@@ -1,0 +1,12 @@
+{
+  "name": "LeafDoctor AI",
+  "description": "A comprehensive AI-powered system for detecting plant diseases from leaf images and providing expert agricultural guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "image_analysis",
+    "agricultural_guidance"
+  ]
+}
